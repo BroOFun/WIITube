@@ -1,0 +1,35 @@
+[406.447] loading first page of "Gaming" (search)
+[407.295] loaded 42 entries for "Gaming" (now 42, 25 Shorts in 2 shelves)
+[408.934] chip "Music"
+[408.966] loading first page of "Music" (search)
+[411.380] loaded 55 entries for "Music" (now 55, 25 Shorts in 2 shelves)
+[414.949] search "wii sports"
+[414.981] loading first page of "wii sports" (search)
+[416.086] loaded 52 entries for "wii sports" (now 52, 25 Shorts in 2 shelves)
+[420.477] loading next page of "wii sports" (search)
+[421.890] loaded 26 entries for "wii sports" (now 78, 41 Shorts in 4 shelves)
+[424.373] chip "For you"
+[424.406] loading first page of "vp9l7J6w9iE" (recommendations)
+[425.515] loaded 20 entries for "vp9l7J6w9iE" (now 20, 0 Shorts in 0 shelves)
+home: "Gaming" kind 2: 42 entries, 25 Shorts in 2 shelves, more: yes
+  _00qdY-e-iw | YAY RAT GAME | SMii7Yplus
+  fNoJlIlLLZA | The Deadliest Catch but it's a Horror Game | SMii7Y
+  n80WackVF0A | 10 New 2026 Games We’re NEVER Uninstalling | gameranx
+chip: "Music" kind 2: 55 entries, 25 Shorts in 2 shelves, more: yes
+  AHO3PqyFa2Q | "Peaceful Christmas Winter Cabin" Soft Holiday Instrumental  | Tim Janis
+  IZsBUtJ3azY | Bruno Mars - It Will Rain (Lyrics) | 7clouds
+  CQnBtJX5UWE | Christmas Songs Playlist 🎅 Top Christmas Songs of All Tim | Christmas Songs and Carols - Love to Sing
+search: "wii sports" kind 2: 52 entries, 25 Shorts in 2 shelves, more: yes
+  vp9l7J6w9iE | Wii Sports - Longplay | Wii | Project Longplay
+  8OLIJDaot7Y | Wii Sports Resorts Horrifying "Easter Egg" | Cyzstix
+  2qvAxPqy2wA | Wii Sports - Title (HQ) | Rhythm Root
+search, scrolled: "wii sports" kind 2: 78 entries, 41 Shorts in 4 shelves, more: yes
+  vp9l7J6w9iE | Wii Sports - Longplay | Wii | Project Longplay
+  8OLIJDaot7Y | Wii Sports Resorts Horrifying "Easter Egg" | Cyzstix
+  2qvAxPqy2wA | Wii Sports - Title (HQ) | Rhythm Root
+for you: "vp9l7J6w9iE" kind 3: 20 entries, 0 Shorts in 0 shelves, more: yes
+  vVcPPAm672w | Wii Sports - Bowling (Tha MC.Kid Vs Beeca Vs Gilles Vs Lee)  | ⚜️Tha Legendary MC.Kid⚜️
+  QgNFWcYvSRE | Wii Sports Club - Longplay | Wii U | Project Longplay
+  QAiwQtlxNbc | Wii Sports - Multiplayer Games #6 | GHEOKYOU
+connections: 3 opened, 65 reused
+app simulation passed

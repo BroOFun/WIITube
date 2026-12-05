@@ -1,0 +1,13 @@
+[380.579] thumbs: ODUnmhKOGW8 failed (TLS handshake failed: i.ytimg.com (SSL - The handshake negotiation failed, -0x6e00), HTTP 0)
+search "wii sports": 52 entries, 25 Shorts in 2 shelves, more: yes
+next page: +30 (now 82 entries, 4 shelves), more: yes
+for you: 30 videos
+for you, next page: +19
+Shorts feed after ODUnmhKOGW8: 8 Shorts
+Shorts feed, next page: +8
+width 640: 4 of the first 5 thumbnails loaded
+width 640: 3 of 3 video thumbnails loaded
+width 854: 4 of the first 5 thumbnails loaded
+width 854: 3 of 4 video thumbnails loaded
+thumbnail as frame: 320x180
+connections: 4 opened, 20 reused
