@@ -1,0 +1,37 @@
+[114.757] loading first page of "Gaming" (search)
+[115.467] loaded 44 entries for "Gaming" (now 44, 25 Shorts in 2 shelves)
+[115.474] thumbs: JYR0RJQk2hc failed (TLS handshake failed: i.ytimg.com (ERROR - This is a bug in the library, -0x006e), HTTP 0)
+[115.474] thumbs: -98iY1V__Dk failed (TLS handshake failed: i.ytimg.com (SSL - Bad input parameters to function, -0x7100), HTTP 0)
+[117.013] chip "Music"
+[117.046] loading first page of "Music" (search)
+[117.916] loaded 46 entries for "Music" (now 46, 25 Shorts in 2 shelves)
+[121.249] search "wii sports"
+[121.281] loading first page of "wii sports" (search)
+[121.859] loaded 54 entries for "wii sports" (now 54, 25 Shorts in 2 shelves)
+[126.505] loading next page of "wii sports" (search)
+[127.074] loaded 27 entries for "wii sports" (now 81, 40 Shorts in 4 shelves)
+[129.553] chip "For you"
+[129.586] loading first page of "vp9l7J6w9iE" (recommendations)
+[129.973] loaded 20 entries for "vp9l7J6w9iE" (now 20, 0 Shorts in 0 shelves)
+home: "Gaming" kind 2: 44 entries, 25 Shorts in 2 shelves, more: yes
+  -98iY1V__Dk | The Witcher 4 - Official Story Trailer | The Game Awards 202 | IGN
+  JYR0RJQk2hc | Racing on Abandoned Island with Random Cars | Hudson's Playground Gaming
+  OtEpPJTBTVQ | The Best Game Awards 2026 Trailers | GameSpot
+chip: "Music" kind 2: 46 entries, 25 Shorts in 2 shelves, more: yes
+  7BIHkZsrGeo | Top Christmas Songs of All Time 🎄 Best Christmas Music Pl | Magic Club
+  s5DwISKic_4 | Tiktok Mashup December 💝💛💙2026💛💚💙(Not Clea | Sun Mashup
+  G_dF1DNVclY | Spotify Playlist 2026 - Top Hits Music Spotify 2026 - Trendi | Music Hunter
+search: "wii sports" kind 2: 54 entries, 25 Shorts in 2 shelves, more: yes
+  vp9l7J6w9iE | Wii Sports - Longplay | Wii | Project Longplay
+  j3r8Au_epSI | Wii Sports Resort - Frisbee Golf: 18 Holes (Straight and Nar | AwesomeGamerland
+  2qvAxPqy2wA | Wii Sports - Title (HQ) | Rhythm Root
+search, scrolled: "wii sports" kind 2: 81 entries, 40 Shorts in 4 shelves, more: yes
+  vp9l7J6w9iE | Wii Sports - Longplay | Wii | Project Longplay
+  j3r8Au_epSI | Wii Sports Resort - Frisbee Golf: 18 Holes (Straight and Nar | AwesomeGamerland
+  2qvAxPqy2wA | Wii Sports - Title (HQ) | Rhythm Root
+for you: "vp9l7J6w9iE" kind 3: 20 entries, 0 Shorts in 0 shelves, more: yes
+  pa1vh2hQXYE | Beating the Wii sports champion | minefa5
+  QgNFWcYvSRE | Wii Sports Club - Longplay | Wii U | Project Longplay
+  15sjzJmCklg | Mario Kart Wii - Complete Longplay - All Cups, All Tracks, A | ModernXP
+connections: 5 opened, 58 reused
+app simulation passed
