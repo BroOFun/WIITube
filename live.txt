@@ -1,0 +1,11 @@
+search "wii sports": 56 entries, 25 Shorts in 2 shelves, more: yes
+next page: +29 (now 85 entries, 4 shelves), more: yes
+for you: 0 videos - next: HTTP 403
+Shorts feed after 4lUvy_ELepQ: 8 Shorts
+Shorts feed, next page: +7
+width 640: 5 of the first 5 thumbnails loaded
+width 640: 3 of 3 video thumbnails loaded
+width 854: 5 of the first 5 thumbnails loaded
+width 854: 4 of 4 video thumbnails loaded
+thumbnail as frame: 320x180
+connections: 4 opened, 8 reused

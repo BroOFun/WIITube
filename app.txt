@@ -1,0 +1,33 @@
+[1658.576] loading first page of "Gaming" (search)
+[1659.375] loaded 43 entries for "Gaming" (now 43, 25 Shorts in 2 shelves)
+[1660.940] chip "Music"
+[1660.972] loading first page of "Music" (search)
+[1661.803] loaded 53 entries for "Music" (now 53, 25 Shorts in 2 shelves)
+[1665.071] search "wii sports"
+[1665.102] loading first page of "wii sports" (search)
+[1665.803] loaded 56 entries for "wii sports" (now 56, 25 Shorts in 2 shelves)
+[1670.687] loading next page of "wii sports" (search)
+[1671.344] loaded 30 entries for "wii sports" (now 86, 40 Shorts in 4 shelves)
+[1673.729] chip "For you"
+[1673.761] loading first page of "vp9l7J6w9iE" (recommendations)
+[1682.341] load "vp9l7J6w9iE" (kind 3) failed: next: HTTP 403
+home: "Gaming" kind 2: 43 entries, 25 Shorts in 2 shelves, more: yes
+  vPZK6N-nQ7E | Busting the Biggest Retro Gaming Myths - Retro Bird | Retro Bird
+  SBy92myYJMg | This Game WILL Destroy Friendships | SMii7Y
+  dI_MVjoctJM | This Might Be The Best Christmas Horror Game… | CaseOh
+chip: "Music" kind 2: 53 entries, 25 Shorts in 2 shelves, more: yes
+  Gf8xDguvM6U | Satellites | kevingatesTV
+  DVSrn0sg6bI | TOP 100 MOST VIRAL PHONK/FUNK 2026 SONGS 🎵 PLAYLIST 🎵 | VELØR
+  9Fv2cXw6Rlo | #Best Cover Songs 2026 ✨ Viral Pop Covers | Top Trending H | Velvet Covers
+search: "wii sports" kind 2: 56 entries, 25 Shorts in 2 shelves, more: yes
+  vp9l7J6w9iE | Wii Sports - Longplay | Wii | Project Longplay
+  P_TD1YF6jyQ | Wii Sports - Baseball (Skill Level 0 - Champion) | AwesomeGamerland
+  2qvAxPqy2wA | Wii Sports - Title (HQ) | Rhythm Root
+search, scrolled: "wii sports" kind 2: 86 entries, 40 Shorts in 4 shelves, more: yes
+  vp9l7J6w9iE | Wii Sports - Longplay | Wii | Project Longplay
+  P_TD1YF6jyQ | Wii Sports - Baseball (Skill Level 0 - Champion) | AwesomeGamerland
+  2qvAxPqy2wA | Wii Sports - Title (HQ) | Rhythm Root
+for you: "vp9l7J6w9iE" kind 3: 0 entries, 0 Shorts in 0 shelves, more: no, status: Couldn't load videos: next: HTTP 403
+FAIL: For you shows no recommendations
+connections: 3 opened, 58 reused
+1 FAILURE(S)

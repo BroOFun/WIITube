@@ -1,0 +1,43 @@
+date:   2026-12-19 15:01 UTC
+commit: 6bd12a0
+
+=== search: ./wiitube-cli search wii sports
+vp9l7J6w9iE  1:17:13  Wii Sports - Longplay | Wii                                   Project Longplay
+z6T4cRwKdeo     1:09  Wii Sports Resort, but Matt and Guest B stop holding back     SansFortnite
+2qvAxPqy2wA     2:25  Wii Sports - Title (HQ)                                       Rhythm Root
+P_TD1YF6jyQ  1:21:00  Wii Sports - Baseball (Skill Level 0 - Champion)              AwesomeGamerland
+8OLIJDaot7Y     8:10  Wii Sports Resorts Horrifying "Easter Egg"                    Cyzstix
+zWk67N_2d2A    21:16  dear wii sports basketball.                                   javeus
+SQHP0LB3NYE     0:28  some random hilarious wii sports video i found on twitter �  Akbrain
+LJ0Zt8OeIK8     0:44  I think I downloaded the wrong WII sports Part 2              Rejected Cartoons
+scnFH-MldJM  10:00:01  Wii Sports Theme Tune 10 hours                                Cameron Cork
+lu7kfMfeBD4    13:41  Wii Sports - All Bosses                                       NintenU
+R1cLKksz3sE     1:13  i turned wii sports into wii sport                            SansFortnite
+WjQNrwrX2Xw    27:44  The NEW Wii Sports Might Be Better Than NBA 2K27…           Zach 2K
+5XNjcRXXB9Y    17:32  wii sports raging and funny moments - baseball championship   Poofesure
+JybHWIzLNW0    58:32  I Played EVERY Wii Sports Game                                Xoai
+Gtuj5TbUCnM    28:54  white girl wii sports                                         grace
+6AtYgs08xSY    31:41  Wii Sports - All 5 Sports!                                    AwesomeGamerland
+cKeGmzp88-U    26:08  Jynxzi & CaseOh Play Wii Sports                               Jynxzi Live
+2Ugmp6wGVE0    32:35  Wii Sports’ Most Dominant Hooper                            vythen
+t0X2Z2DZwGY    25:32  Wii Sports Corrupted Is SO FUN!                               Tropix
+ohL648H5g18     0:32  I think I downloaded the wrong wii sports (part 6)            Rejected Cartoons
+--> search: OK
+
+=== info: ./wiitube-cli info dQw4w9WgXcQ
+error: no client worked (visionos: player: HTTP 403; tv_samsung: skipped (needs JS solver))
+--> info: FAILED
+
+=== get: ./wiitube-cli get dQw4w9WgXcQ -q 240 -o test-output/test
+error: no client worked (visionos: player: HTTP 403; tv_samsung: skipped (needs JS solver))
+--> get: FAILED
+
+=== seek: sh -c "./wiitube-cli" seek "dQw4w9WgXcQ" 60 -q 240 -o "test-output/seek" | tee "test-output/seek.txt"
+error: no client worked (visionos: player: HTTP 403; tv_samsung: skipped (needs JS solver))
+--> seek: OK
+
+=== captions: ./wiitube-cli captions dQw4w9WgXcQ 20
+error: no client worked (visionos: player: HTTP 403; tv_samsung: skipped (needs JS solver))
+--> captions: FAILED
+
+summary: 3 step(s) failed
