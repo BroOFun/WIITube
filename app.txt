@@ -1,0 +1,35 @@
+[81.895] loading first page of "Gaming" (search)
+[82.617] loaded 38 entries for "Gaming" (now 38, 25 Shorts in 2 shelves)
+[84.160] chip "Music"
+[84.192] loading first page of "Music" (search)
+[85.069] loaded 55 entries for "Music" (now 55, 25 Shorts in 2 shelves)
+[88.159] search "wii sports"
+[88.190] loading first page of "wii sports" (search)
+[88.753] loaded 54 entries for "wii sports" (now 54, 25 Shorts in 2 shelves)
+[93.161] loading next page of "wii sports" (search)
+[93.693] loaded 30 entries for "wii sports" (now 84, 40 Shorts in 4 shelves)
+[96.025] chip "For you"
+[96.057] loading first page of "vp9l7J6w9iE" (recommendations)
+[96.684] loaded 20 entries for "vp9l7J6w9iE" (now 20, 0 Shorts in 0 shelves)
+home: "Gaming" kind 2: 38 entries, 25 Shorts in 2 shelves, more: yes
+  _YkFRLUJPa8 | That Is NOT My Dad.. (Full Game) | Cam2r Gaming
+  QNLMZJlSkzQ | ROBLOX GOOF.. | FoltynPlays
+  Nb0f9tWI_Yo | The Best and Worst Games of 2026 | penguinz0
+chip: "Music" kind 2: 55 entries, 25 Shorts in 2 shelves, more: yes
+  IJiGNYnkpBk | Timeless Hits of the 70s 🔴 Eagles, Elton John, Paul McCar | Magnum Opus Music & More™
+  pIr1RJYz1Ro | Stella Lefty - Boston (Lyrics) | Ethereal Music
+  977mwECmDs4 | Bow Bow Bow | Zeddy Will
+search: "wii sports" kind 2: 54 entries, 25 Shorts in 2 shelves, more: yes
+  vp9l7J6w9iE | Wii Sports - Longplay | Wii | Project Longplay
+  z6KKz9U8EIg | Longplay of Wii Sports | LongplayArchive
+  2qvAxPqy2wA | Wii Sports - Title (HQ) | Rhythm Root
+search, scrolled: "wii sports" kind 2: 84 entries, 40 Shorts in 4 shelves, more: yes
+  vp9l7J6w9iE | Wii Sports - Longplay | Wii | Project Longplay
+  z6KKz9U8EIg | Longplay of Wii Sports | LongplayArchive
+  2qvAxPqy2wA | Wii Sports - Title (HQ) | Rhythm Root
+for you: "vp9l7J6w9iE" kind 3: 20 entries, 0 Shorts in 0 shelves, more: yes
+  40OXYGowU9w | Beating the Wii Sports Resort champions | minefa5
+  m4plxi_70wk | LIVE | Race 1 | bp Adelaide Grand Final | 2026 GT1 Race Club | GTWorld
+  QgNFWcYvSRE | Wii Sports Club - Longplay | Wii U | Project Longplay
+connections: 3 opened, 64 reused
+app simulation passed
